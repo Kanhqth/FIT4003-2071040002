@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net" pages="2">
+  <diagram id="JRPat0_ia_-FxiRqPF6x" name="Trang-2">
+    <mxGraphModel dx="11511" dy="6818" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="0" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-jXJCh0PbbaSYrm7qjup-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;" value="" vertex="1">
+          <mxGeometry height="30" width="60" x="150" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="-jXJCh0PbbaSYrm7qjup-3" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" value="" vertex="1">
+          <mxGeometry height="60" width="100" x="-5470" y="-2550" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="MRo5WhlwGKBu6CcoQlYE" name="Trang-3">
+    <mxGraphModel dx="1030" dy="596" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-2" edge="1" parent="1" source="TKEGA9PRKlgnGW3SNEsj-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;endSize=8;startSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;labelBackgroundColor=none;strokeColor=light-dark(#224ea5, #ededed);" value="&lt;b&gt;BẮT ĐẦU&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="360" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-7" edge="1" parent="1" source="TKEGA9PRKlgnGW3SNEsj-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endSize=8;startSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;strokeWidth=2;strokeColor=light-dark(#176c97, #ededed);" value="tongDoanhThu = 8.6" vertex="1">
+          <mxGeometry height="50" width="260" x="285" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-9" edge="1" parent="1" source="TKEGA9PRKlgnGW3SNEsj-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;strokeColor=light-dark(#0b2799, #ededed);" value="doanhThuEastCoast = tongDoanhThu * 0.58" vertex="1">
+          <mxGeometry height="50" width="260" x="285" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-11" edge="1" parent="1" source="TKEGA9PRKlgnGW3SNEsj-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-10" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;strokeWidth=2;size=15;strokeColor=light-dark(#4a54d9, #ededed);" value="In doanhThuEastCoast (trieuUSD)" vertex="1">
+          <mxGeometry height="50" width="260" x="285" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="TKEGA9PRKlgnGW3SNEsj-12" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;strokeColor=light-dark(#589fd5, #ededed);" value="&lt;b&gt;KẾT THÚC&lt;/b&gt;" vertex="1">
+          <mxGeometry height="50" width="110" x="360" y="420" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
