@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int soThuNhat = 50;
+    int soThuHai = 100;
+    int total = soThuNhat + soThuHai;
+
+    cout << "Tong cua hai so la: " << total << endl;
+    return 0;
+}
