@@ -6,13 +6,14 @@ Sinh vien: Quang Thi Kieu Anh - MSSV: 2071040002 - Lop: KHMT 20-01
 
 ```text
 tuan2/
-â”œâ”€â”€ functions/       # 25 file header tu bai01.h den bai25.h
-â”‚   â”œâ”€â”€ bai01.h
-â”‚   â”œâ”€â”€ ...
-â”‚   â””â”€â”€ bai25.h
-â”œâ”€â”€ main.cpp         # Chuong trinh chinh tich hop menu switch-case
-â”œâ”€â”€ .gitignore
-â””â”€â”€ README.md
+|-- functions/          # 25 file header tu bai01.h den bai25.h
+|   |-- bai01.h
+|   |-- ...
+|   `-- bai25.h
+|-- main.cpp            # Chuong trinh chinh tich hop menu switch-case
+|-- luudo_t2.drawio     # Luu do thuat toan Tuan 2
+|-- .gitignore
+`-- README.md
 ```
 
 ## Huong dan bien dich va chay chuong trinh
