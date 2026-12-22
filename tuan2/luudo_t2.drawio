@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="3zlmrg8V6tjBASxb9FiR">
+    <mxGraphModel dx="2394" dy="1125" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-2" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="388" y="105.80003356933594" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" value="BẮT ĐẦU" vertex="1">
+          <mxGeometry height="36" width="75" x="350" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-6" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="388" y="175.40000915527344" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;code style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;Khai báo: int males, females&lt;/code&gt;" vertex="1">
+          <mxGeometry height="36" width="120" x="327.5" y="109" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-7" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="388" y="244.20001220703125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-5" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="In tiêu đề và lời nhắc / Nhập: males, females" vertex="1">
+          <mxGeometry height="36" width="231" x="272" y="178" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-10" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.569;entryY=-0.059;entryDx=0;entryDy=0;entryPerimeter=0;" target="XYQ8nMRTT7QAS2zn4gUz-14">
+          <mxGeometry relative="1" x="0.1242" as="geometry">
+            <mxPoint x="257.8" y="421.52" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-11" connectable="0" parent="XYQ8nMRTT7QAS2zn4gUz-10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Đúng" vertex="1">
+          <mxGeometry relative="1" x="0.1916" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-12" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="-0.0709" as="geometry">
+            <mxPoint x="508.4" y="424.41" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-13" connectable="0" parent="XYQ8nMRTT7QAS2zn4gUz-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Sai" vertex="1">
+          <mxGeometry relative="1" x="-0.0709" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-8" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;code style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;males &amp;lt; 0 || females &amp;lt; 0 ?&lt;/code&gt;" vertex="1">
+          <mxGeometry height="134" width="128.5" x="323.25" y="244" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-14" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;code style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;In: Loi: So luong nam va nu khong duoc am.&lt;/code&gt;" vertex="1">
+          <mxGeometry height="60" width="135" x="181" y="427" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-16" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="XYQ8nMRTT7QAS2zn4gUz-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="509.60240963855426" y="531.3976271296121" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;code style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;total = males + females&lt;/code&gt;" vertex="1">
+          <mxGeometry height="60" width="142.5" x="438" y="427" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-18" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" x="-0.8333" as="geometry">
+            <mxPoint x="412.98" y="666.34" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-19" connectable="0" parent="XYQ8nMRTT7QAS2zn4gUz-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Sai" vertex="1">
+          <mxGeometry relative="1" x="-0.0339" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-25" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XYQ8nMRTT7QAS2zn4gUz-26">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600.927696136107" y="940.0723038638932" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-27" connectable="0" parent="XYQ8nMRTT7QAS2zn4gUz-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Đúng" vertex="1">
+          <mxGeometry relative="1" x="-0.4641" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-17" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;code style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;total == 0 ?&lt;/code&gt;" vertex="1">
+          <mxGeometry height="106" width="105.25" x="456.63" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-22" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="413.25" y="870.6747429169804" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;code dir=&quot;ltr&quot; style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;malePercent = (static_cast&amp;lt;double&amp;gt;(males) / total) * 100.0&lt;/code&gt;&amp;nbsp;&lt;div&gt;&amp;nbsp;&lt;code dir=&quot;ltr&quot; style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;femalePercent = (static_cast&amp;lt;double&amp;gt;(females) / total) * 100.0&lt;/code&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="153" width="142.5" x="342" y="669" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-28" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="404.1014492753625" y="1064.4057617187502" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-23" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;code dir=&quot;ltr&quot; style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;In (fixed, setprecision(2)):&lt;/code&gt;&lt;div&gt;&lt;code dir=&quot;ltr&quot; style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;Ti le phan tram nam: malePercent%&lt;/code&gt;&lt;div&gt;&lt;code dir=&quot;ltr&quot; style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;Ti le phan tram nu: femalePercent%&lt;/code&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="153" width="161.25" x="323.25" y="872" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-29" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="XYQ8nMRTT7QAS2zn4gUz-31">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="424.6811771116397" y="1067.8840579710147" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-26" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;code style=&quot;font-family: &amp;quot;Roboto Mono&amp;quot;, monospace; background-color: rgb(240, 244, 249); border-radius: 4px; padding: 1px 4px;&quot;&gt;In: Loi: Tong si so phai lon hon 0.&lt;/code&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="534.997696136107" y="965.0023038638932" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-31" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;" value="KẾT THÚC" vertex="1">
+          <mxGeometry height="55" width="100" x="337.5" y="1069" as="geometry" />
+        </mxCell>
+        <mxCell id="XYQ8nMRTT7QAS2zn4gUz-34" edge="1" parent="1" source="XYQ8nMRTT7QAS2zn4gUz-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XYQ8nMRTT7QAS2zn4gUz-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
